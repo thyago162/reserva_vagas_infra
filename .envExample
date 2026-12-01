@@ -1,0 +1,8 @@
+# Copy to .env and fill in real values. Never commit .env.
+MYSQL_ROOT_PASSWORD=""
+MYSQL_DATABASE=""
+MYSQL_USER=""
+MYSQL_PASSWORD=""
+
+RABBITMQ_USER=""
+RABBITMQ_PASSWORD=""
